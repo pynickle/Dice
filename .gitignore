@@ -120,6 +120,13 @@ runs/
 
 node_modules/
 
-.project
-
 /.settings/
+
+/.agents/
+/.codex/
+opencode.jsonc
+.mcp.json
+
+AGENTS.md
+
+common/src/generated/resources/.cache

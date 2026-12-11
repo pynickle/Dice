@@ -3,7 +3,15 @@
     "master"
   ],
   "plugins": [
-    "@semantic-release/commit-analyzer",
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "conventionalcommits",
+        "parserOpts": {
+          "noteKeywords": ["BREAKING CHANGE", "BREAKING CHANGES", "BREAKING"]
+        }
+      }
+    ],
     [
       "@semantic-release/release-notes-generator",
       {
@@ -47,9 +55,9 @@
     [
       "semantic-release-minecraft",
       {
-        "game_versions": ["26.1", "26.1.1"],
+        "game_versions": ["26.2"],
         "mod_loaders": "${ loader }",
-        "display_name": "[${ name } 26.1] ${ nextRelease.version }",
+        "display_name": "[${ name } 26.2] ${ nextRelease.version }",
         "glob": "${ loader }/build/libs/Dice-${ nextRelease.version }.jar",
         "strategies": [
           {
@@ -76,11 +84,11 @@
       "release": "patch"
     },
     {
-      "type": "imp",
+      "type": "style",
       "release": "patch"
     },
     {
-      "type": "chore",
+      "type": "imp",
       "release": "patch"
     }
   ]
