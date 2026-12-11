@@ -1,3 +1,17 @@
+## [3.0.0](https://github.com/pynickle/Dice/compare/v2.0.3...v3.0.0) (2026-12-11)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.2
+
+### ✨ Features
+
+* port to 26.2 ([fe562ff](https://github.com/pynickle/Dice/commit/fe562ff531c88c5a14da31fd4f4698a9914c6e6b))
+
+### 👷 CI/CD
+
+* remove test step from release workflow ([89cacea](https://github.com/pynickle/Dice/commit/89cacea9b60edaa7ec843fe8365af78cc72b71f1))
+
 ## [2.0.3](https://github.com/pynickle/Dice/compare/v2.0.2...v2.0.3) (2026-04-05)
 
 ### 🔧 Miscellaneous Changes
