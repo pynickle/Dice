@@ -1,3 +1,13 @@
+## [4.0.0](https://github.com/pynickle/Dice/compare/v3.0.0...v4.0.0) (2026-12-11)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.3
+
+### ✨ Features
+
+* port to 26.3 ([bde8b21](https://github.com/pynickle/Dice/commit/bde8b2115fb82e32d893ff746b670ea5f077a58d))
+
 ## [3.0.0](https://github.com/pynickle/Dice/compare/v2.0.3...v3.0.0) (2026-12-11)
 
 ### ⚠ BREAKING CHANGES
