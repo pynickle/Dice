@@ -14,6 +14,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MoveSimulationType;
 import net.minecraft.world.entity.MoverType;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.storage.ValueInput;
@@ -129,6 +130,14 @@ public class DiceEntity extends Entity {
     @Override
     protected @NotNull MovementEmission getMovementEmission() {
         return MovementEmission.NONE;
+    }
+
+    // 26.4: this entity simulates its trajectory on both sides (like
+    // Projectile/ItemEntity); without this, Entity.move() rejects
+    // client-side movement simulation in dev runs.
+    @Override
+    public MoveSimulationType getMoveSimulationType() {
+        return MoveSimulationType.SERVER_AND_CLIENT;
     }
 
     @Override

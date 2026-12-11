@@ -19,20 +19,20 @@ Only the latest Minecraft version is actively maintained. Older version branches
 
 | Minecraft Version | Branch | Java | Loaders | Status |
 | --- | --- | --- | --- | --- |
-| `26.3` | `master` | Java 25 | Fabric, NeoForge | Active (Primary) |
+| `26.4` | `master` | Java 25 | Fabric, NeoForge | Active (Primary) |
 | `26.1.x` | `26.1.2` | Java 25 | Fabric, NeoForge | Previous 26.x release |
 | `1.21.11` | `1.21.11` | Java 21 | Fabric, NeoForge | Legacy |
 | `1.21.5`–`1.21.7`, `1.21.1` | `1.21.5`, `1.21.6`, `1.21.7`, `Architectury-1.21.1` | Java 21 | Fabric, NeoForge | Legacy |
 
 ## Dependencies
 
-- **Fabric:** Fabric Loader `>=0.20.1` and Fabric API for Minecraft 26.3.
-- **NeoForge:** NeoForge `26.3.0.119` or later.
+- **Fabric:** Fabric Loader `>=0.20.1` and Fabric API for Minecraft 26.4.
+- **NeoForge:** NeoForge `26.4.0.16-beta` or later.
 - **Java:** Java 25.
 
 ## Development & Building
 
-- This branch (`master`) targets **Minecraft 26.3** on **Java 25** (Architectury multi-loader layout: `common`, `fabric`, `neoforge`, using `dev.architectury.loom-no-remap` — no mappings and no Architectury API at runtime on 26.x).
+- This branch (`master`) targets **Minecraft 26.4** on **Java 25** (Architectury multi-loader layout: `common`, `fabric`, `neoforge`, using `dev.architectury.loom-no-remap` — no mappings and no Architectury API at runtime on 26.x).
 - Compile all modules:
 
 ```powershell
