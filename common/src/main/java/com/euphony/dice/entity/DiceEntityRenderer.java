@@ -45,7 +45,9 @@ public class DiceEntityRenderer extends EntityRenderer<DiceEntity, DiceRenderSta
         RenderType renderType = getRenderType(diceRenderState, model, flag);
         if (renderType != null) {
             int color = ((255) << 24) | ((diceRenderState.red & 255) << 16) | ((diceRenderState.green & 255) << 8) | (diceRenderState.blue & 255);
-            submitNodeCollector.submitModel(model, diceRenderState, stack, renderType, diceRenderState.lightCoords, OverlayTexture.NO_OVERLAY, color, null, diceRenderState.outlineColor, null);
+            // 26.3: submitModel takes a nullable UvMapping instead of a sprite,
+            // and the crumbling overlay is submitted separately (not needed here).
+            submitNodeCollector.submitModel(model, diceRenderState, stack, renderType, diceRenderState.lightCoords, OverlayTexture.NO_OVERLAY, color, null, diceRenderState.outlineColor);
         }
 
         super.submit(diceRenderState, stack, submitNodeCollector, cameraRenderState);
